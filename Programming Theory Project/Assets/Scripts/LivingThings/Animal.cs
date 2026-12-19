@@ -37,6 +37,8 @@ namespace LivingThings
             Talk(GetTalkText());
         }
 
+        // ABSTRACTION
+        // POLYMORPHISM
         protected void Talk(string message)
         {
             var textObject = new GameObject("Text", typeof(TextMesh))
@@ -59,16 +61,19 @@ namespace LivingThings
             return "...";
         }
 
+        // ABSTRACTION
         public virtual void Feed(Food food)
         {
             if (food) Feeling = TryFood(food) ? Feelings.Happy : Feelings.Hungry;
         }
 
+        // ABSTRACTION
         public virtual void Drink(Drink drink)
         {
             if (drink) Feeling = TryDrink(drink) ? Feelings.Happy : Feelings.Thirsty;
         }
 
+        // ABSTRACTION
         public virtual void Move()
         {
             if (!_isMoving && RigidBody.linearVelocity == Vector3.zero)
@@ -77,6 +82,7 @@ namespace LivingThings
             }
         }
 
+        // ABSTRACTION
         private IEnumerator KeepMoving()
         {
             _isMoving  = true;

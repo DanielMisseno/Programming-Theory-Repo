@@ -5,14 +5,18 @@ namespace LivingThings
 {
     public class Cat : Mammal
     {
+        // ENCAPSULATION
         private static readonly int IsMoving = Animator.StringToHash("isMoving");
+        // ENCAPSULATION
         private Animator _animator;
 
+        // POLYMORPHISM
         public override string GetTalkText()
         {
             return "meow";
         }
 
+        // POLYMORPHISM
         protected override bool TryFood(Food food)
         {
             return food.GetType() == typeof(Meat);

@@ -3,14 +3,18 @@ using UnityEngine;
 
 public abstract class Thing : MonoBehaviour
 {
+    // ENCAPSULATION
     protected virtual int MaxCommonNameLength => 30;
 
+    // ENCAPSULATION
     [SerializeField]
     private string commonName;
 
+    // ENCAPSULATION
     [SerializeField]
     private Sprite sprite;
 
+    // ENCAPSULATION
     public string CommonName
     {
         get => commonName;

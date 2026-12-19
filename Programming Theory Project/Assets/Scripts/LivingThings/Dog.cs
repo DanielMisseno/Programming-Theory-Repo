@@ -5,14 +5,19 @@ namespace LivingThings
 {
     public class Dog : Mammal
     {
+        // ENCAPSULATION
         private static readonly int IsMoving = Animator.StringToHash("isMoving");
+        // ENCAPSULATION
         private Animator _animator;
 
+        // POLYMORPHISM
         public override string GetTalkText()
         {
+            // INHERITANCE
             return Feeling == Feelings.Angry ? "grrr": "woof woof";
         }
 
+        // POLYMORPHISM
         protected override bool TryFood(Food food)
         {
             return food.GetType() == typeof(Bone) || food.GetType() == typeof(Meat);
